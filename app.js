@@ -71,13 +71,3 @@ window.addEventListener("resize",fit);
     });
   });
 })();
-
-const cf=document.getElementById("contactForm");
-if(cf){
-  cf.addEventListener("submit",e=>{
-    e.preventDefault();
-    const msg=document.getElementById("formMsg");
-    if(msg) msg.classList.add("show");
-    cf.reset();
-  });
-}
